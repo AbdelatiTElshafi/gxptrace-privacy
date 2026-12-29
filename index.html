@@ -12,7 +12,7 @@ h1{font-size:1.8rem}h2{font-size:1.2rem;margin-top:2rem}
 </head>
 <body>
 <h1>GXPTrace Privacy Policy</h1>
-<p class="meta">Effective date: 15 December 2026<br>
+<p class="meta">Effective date: 29 December 2026<br>
 Publisher: GXPWAY Vision Technologies &amp; Consulting, Doha, Qatar<br>
 Contact: <a href="mailto:sales@gxpway.com">sales@gxpway.com</a></p>
 
@@ -22,10 +22,20 @@ Contact: <a href="mailto:sales@gxpway.com">sales@gxpway.com</a></p>
 <ul>
 <li><strong>Login details:</strong> username and password are sent to your organization's GXPTrace server to sign you in. A session token is stored on the device.</li>
 <li><strong>Operational data:</strong> barcodes and serial numbers you scan, and the actions you perform (receiving, shipping, packing, status changes), are sent to your organization's server. That server may report these events to the regulatory traceability system your organization is registered with.</li>
+<li><strong>Notifications:</strong> if you allow notifications, the app sends a device notification token (issued by Google Firebase Cloud Messaging) and your app language to your organization's server, so it can send you alerts such as new orders. Alerts are also stored in your account's notification inbox. You can turn notifications off in the device settings; the token is removed when you log out.</li>
+<li><strong>Device and app version:</strong> the app version and device type are sent together with the token so the server can tell whether an update is required.</li>
 <li><strong>Camera:</strong> used only to read barcodes. Images are not stored or uploaded.</li>
+<li><strong>Failed operations list:</strong> operations that the server refused are kept on the device with the user name, so that the same user can review them. Another user of the device does not see them.</li>
 <li><strong>Settings:</strong> language, server address and similar preferences are stored on the device.</li>
 </ul>
 
+<h2>Who receives data</h2>
+<ul>
+<li>Your organization, through its GXPTrace server.</li>
+<li><b>Google Firebase Cloud Messaging</b>, for the notification token above.</li>
+<li><b>Google Firebase Crashlytics</b>: when the app fails, a crash report is sent with the technical error, the device model, the Android version, the app version and an installation identifier. The app does not add your name, your password or the codes you scan.</li>
+<li>Google Play, for the check for app updates.</li>
+</ul>
 <h2>What we do not do</h2>
 <p>No advertising, no sale of personal data, no advertising identifiers.</p>
 
